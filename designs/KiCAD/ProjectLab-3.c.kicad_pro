@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ProjectLab-3.b.kicad_pro",
+    "filename": "ProjectLab-3.c.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -656,9 +656,9 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ProjectLab-3.b.kicad_sch",
+        "filename": "ProjectLab-3.c.kicad_sch",
         "name": "",
-        "uuid": "fd8010d9-5cd5-4ac0-976c-8b641f8245a5"
+        "uuid": "de6decdf-f566-43d3-88f5-640ee4ee3f68"
       }
     ],
     "used_designators": "",
@@ -666,7 +666,7 @@
   },
   "sheets": [
     [
-      "fd8010d9-5cd5-4ac0-976c-8b641f8245a5",
+      "de6decdf-f566-43d3-88f5-640ee4ee3f68",
       ""
     ]
   ],
