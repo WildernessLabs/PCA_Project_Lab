@@ -172,7 +172,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -184,7 +183,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -196,7 +194,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -472,7 +469,6 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
-      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -492,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ProjectLab-3.e.kicad_pro",
+    "filename": "ProjectLab-3.f.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -520,8 +516,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -660,9 +656,9 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ProjectLab-3.e.kicad_sch",
+        "filename": "ProjectLab-3.f.kicad_sch",
         "name": "",
-        "uuid": "19f27cab-636a-48a7-adb4-21fc0ed4bd53"
+        "uuid": "3c6993c0-6cae-4df7-a748-af7fff527937"
       }
     ],
     "used_designators": "",
@@ -670,7 +666,7 @@
   },
   "sheets": [
     [
-      "19f27cab-636a-48a7-adb4-21fc0ed4bd53",
+      "3c6993c0-6cae-4df7-a748-af7fff527937",
       ""
     ]
   ],
